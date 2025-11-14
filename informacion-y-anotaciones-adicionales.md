@@ -1,0 +1,2 @@
+Este documento no debe tomarse de manera oficial, mas bien como un "pizarrón" en donde se plasmarán las ideas del proyecto:
+https://docs.google.com/document/d/1ZNoN3vyJ7JLLkHVfEKtX-ygQeVU3_PPwC8Bl6EsX3Lk/edit?usp=sharing
